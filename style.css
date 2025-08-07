@@ -1,0 +1,127 @@
+/* style.css */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff0f5;
+  color: #333;
+}
+
+nav {
+  background-color: #ffc0cb;
+  padding: 1em;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 1em;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.main-header {
+  padding: 2em;
+  background-color: #ffe4e1;
+  text-align: center;
+}
+
+.video-section,
+.team,
+.contact-form {
+  padding: 2em;
+  max-width: 800px;
+  margin: auto;
+}
+
+.video-container {
+  margin-top: 1em;
+  display: flex;
+  justify-content: center;
+}
+
+.team-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  justify-content: center;
+}
+
+.member {
+  background-color: #fff;
+  padding: 1em;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 1em;
+  padding: 0.75em;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background-color: #ff69b4;
+  color: white;
+  padding: 0.75em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 1em;
+  background-color: #ffc0cb;
+  color: white;
+  margin-top: 2em;
+}
+
+
+/* style.css */
+body {
+  background-color: #fffafc;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* تخصيص لون البمبي */
+.bg-pink {
+  background-color: #ff69b4 !important;
+}
+.btn-pink {
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+}
+.btn-pink:hover {
+  background-color: #ff85c1;
+}
+
+.card img {
+  width: 100px;
+  height: 100px;
+  margin: auto;
+  object-fit: cover;
+}
+
+.card-title {
+  margin-top: 10px;
+}
